@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/erl/NSK/motor_control/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
